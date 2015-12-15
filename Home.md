@@ -50,7 +50,23 @@ vimrc中配置,如果不习惯,可以去掉,[相关参考](http://jeffkreeftmeij
 具体见文档 [tern_for_vim](https://github.com/marijnh/tern_for_vim)
 
 
+#### 5.Macvim
 
+安装最新mac vim ,可以正常打开
+
+需要sudo
+
+```
+mv /usr/bin/vim /usr/bin/vim.bk
+ln -s /usr/local/bin/mvim /usr/bin/vim
+```
+
+在.bashrc/.bash_profile中加入
+
+```
+alias vi='mvim -v'
+alias vim='mvim -v'
+```
 
 ## 常见问题FAQ
 
