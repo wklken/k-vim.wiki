@@ -1,8 +1,8 @@
-Welcome to the k-vim wiki!
+# k-vim wiki
 
-All in one page, coming soon...
+## 入口
 
-
+1. 更新日志
 
 ## 疑问解决步骤
 
@@ -68,7 +68,9 @@ alias vi='mvim -v'
 alias vim='mvim -v'
 ```
 
-## 常见问题FAQ
+#### 6.YCM补全失效
+
+如果YCM更新, 可能需要重编译, 否则自动补全可能失效
 
 
 ## vim资源
