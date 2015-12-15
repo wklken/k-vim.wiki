@@ -26,6 +26,9 @@ version: 9.1 大版本更新
 2. YCM 开启语法关键字补全 'let g:ycm_seed_identifiers_with_syntax=1'
 3. 插件 'terryma/vim-expand-region', 增加自定义每次加减的区域配置
 4. 解决在insert mode粘贴代码缩进错乱问题(以前需要:set paste . 即k-vim中F5快捷键, 现在不需要了)
+
+其他:
+1. UPDATE_LOG文件迁移到github wiki
 ```
 
 ## 2015-05-02
