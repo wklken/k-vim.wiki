@@ -16,7 +16,9 @@ All in one page, coming soon...
 
 ## 安装常见问题
 
-1.编译自动补全YouCompleteMe(耗时略长, 但绝对值得)
+#### 1.编译自动补全YouCompleteMe
+
+(耗时略长, 但绝对值得)
 
 ```
 cd ~/.vim/bundle/YouCompleteMe
@@ -27,11 +29,11 @@ cd ~/.vim/bundle/YouCompleteMe
 
 这个插件需要Vim 7.3.584,所以,如果vim版本太低,需要[编译安装](https://github.com/Valloric/YouCompleteMe/wiki/Building-Vim-from-source)
 
-2.相对行号
+#### 2.相对行号
 
 vimrc中配置,如果不习惯,可以去掉,[相关参考](http://jeffkreeftmeijer.com/2012/relative-line-numbers-in-vim-for-super-fast-movement/)
 
-3.配置主题
+#### 3.配置主题
 
 到vimrc中修改colortheme,可以使用molokai(用惯sublimetext2的童鞋很熟悉)
 
@@ -41,7 +43,7 @@ vimrc中配置,如果不习惯,可以去掉,[相关参考](http://jeffkreeftmeij
 
 如果是mac原生terminal, 可以参考这里的配置 [issue104](https://github.com/wklken/k-vim/issues/104)
 
-4.Javascript不能自动补全
+#### 4.Javascript不能自动补全
 
 `vimrc.bundles`中`marijnh/tern_for_vim`默认没有打开, 需要打开安装插件, 需要依赖nodejs&npm
 
