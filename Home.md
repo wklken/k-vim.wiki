@@ -96,9 +96,15 @@ vim --version | grep ptyhon
 
 
 # 重新编译安装vim
-sudo yum install python-devel
+sudo yum install python-devel python36-devel
 cd github/vim
 ./configure --enable-pythoninterp=yes --enable-python3interp=yes && make && make install
+# 可能需要
+# ./configure  --with-features=huge \
+#              --enable-pythoninterp=yes --enable-python3interp=yes \
+#              --enable-multibyte=yes  --enable-cscope  --enable-fontset --with-python3-command \
+#              --with-python-config-dir=/usr/lib64/python2.7/config \
+#              --with-python3-config-dir=/usr/lib64/python3.6/config-3.6m-x86_64-linux-gnu
 
 # 验证
 vim --version | grep ptyhon
