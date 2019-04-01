@@ -16,7 +16,7 @@
 
 ## 安装常见问题
 
-#### 1.编译自动补全YouCompleteMe
+### 1.编译自动补全YouCompleteMe
 
 (耗时略长, 但绝对值得)
 
@@ -29,11 +29,11 @@ cd ~/.vim/bundle/YouCompleteMe
 
 这个插件需要Vim 7.3.584,所以,如果vim版本太低,需要[编译安装](https://github.com/Valloric/YouCompleteMe/wiki/Building-Vim-from-source)
 
-#### 2.相对行号
+### 2.相对行号
 
 vimrc中配置,如果不习惯,可以去掉,[相关参考](http://jeffkreeftmeijer.com/2012/relative-line-numbers-in-vim-for-super-fast-movement/)
 
-#### 3.配置主题
+### 3.配置主题
 
 到vimrc中修改colortheme,可以使用molokai(用惯sublimetext2的童鞋很熟悉)
 
@@ -43,14 +43,14 @@ vimrc中配置,如果不习惯,可以去掉,[相关参考](http://jeffkreeftmeij
 
 如果是mac原生terminal, 可以参考这里的配置 [issue104](https://github.com/wklken/k-vim/issues/104)
 
-#### 4.Javascript不能自动补全
+### 4.Javascript不能自动补全
 
 `vimrc.bundles`中`marijnh/tern_for_vim`默认没有打开, 需要打开安装插件, 需要依赖nodejs&npm
 
 具体见文档 [tern_for_vim](https://github.com/marijnh/tern_for_vim)
 
 
-#### 5.Macvim
+### 5.Macvim
 
 安装最新mac vim ,可以正常打开
 
@@ -68,9 +68,47 @@ alias vi='mvim -v'
 alias vim='mvim -v'
 ```
 
-#### 6.YCM补全失效
+### 6.YCM补全失效
 
 如果YCM更新, 可能需要重编译, 否则自动补全可能失效
+
+
+<br/>
+
+### 7. vim不支持python2或python3
+
+参考:
+
+- <https://stackoverflow.com/questions/21081437/recompile-vim-with-python-support-for-clang-complete>
+- <https://github.com/vim/vim/blob/master/src/INSTALL>
+
+
+由于多数vim版本无法使用此脚本自动安装YouCompleteMe，因此可源码安装vim v8.0+
+
+```sh
+# 可能出现的错误信息:
+YouCompleteMe unavailable: requires Vim compiled with Python (2.7.1+ or 3.4+) support.
+
+# 查看
+vim --version | grep ptyhon
+- python
+- python3
+
+
+# 重新编译安装vim
+sudo yum install python-devel
+cd github/vim
+./configure --enable-pythoninterp=yes --enable-python3interp=yes && make && make install
+
+# 验证
+vim --version | grep ptyhon
++ python
++ python3
+```
+
+
+<br/>
+<br/>
 
 
 ## vim资源
