@@ -90,7 +90,7 @@ alias vim='mvim -v'
 YouCompleteMe unavailable: requires Vim compiled with Python (2.7.1+ or 3.4+) support.
 
 # 查看
-vim --version | grep ptyhon
+vim --version | grep python
 - python
 - python3
 
@@ -107,7 +107,7 @@ cd github/vim
 #              --with-python3-config-dir=/usr/lib64/python3.6/config-3.6m-x86_64-linux-gnu
 
 # 验证
-vim --version | grep ptyhon
+vim --version | grep python
 + python
 + python3
 ```
